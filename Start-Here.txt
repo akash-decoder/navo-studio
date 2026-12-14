@@ -1,0 +1,32 @@
+NAVO STUDIO 0.6    |    Windows 10 and 11, x64
+
+1. Extract the whole ZIP into a normal folder.
+2. For double-click opening, run Install Navo.cmd and confirm the prompt.
+3. Open Welcome.navo. If asked, choose Navo Studio and Always.
+4. Click File > Save as to create your first document. Press Ctrl+S to save again.
+
+This is a local, unsigned build. If your computer does not allow it, open Navo-Studio-0.6.html in Edge or Chrome instead. No account, Python or installation is needed to use the HTML file.
+
+Everyday use
+
+File > New document starts a blank page. Write mode edits formatted text. Read mode hides the formatting tools. Source mode shows the file text. The outline jumps to a heading. Ctrl+O opens a document, Ctrl+Shift+S saves a separate file, and Ctrl+P opens printing. On macOS use Command in the browser. Save before closing. There is no autosave or cloud backup.
+
+Use a .navo file for continued editing. These are UTF-8 text documents with Markdown formatting. Advanced directives and some embedded markup switch to Source mode to protect them. Use Source to preserve precise formatting. Editing visually can change Markdown syntax and spacing. Do not edit compact header line counts without updating the header.
+
+File > Open supports .navo, .md, .txt, older .aidoc files and text extraction from .docx. A Word import is a new document. Images, page layout and complex Word formatting are not imported. Files opened by drag-and-drop or through a browser without direct file access need Save as or Download a copy. The desktop file limit is 16 MiB.
+
+Sharing
+
+Export > Print / Save PDF opens the print dialog. Choose Save as PDF and turn off browser headers and footers. Word export creates a new .docx with common formatting and basic tables. It does not preserve complex layout, embedded images or all links. Export > Markdown writes the visible text without metadata. These exports include the entire document, including instruction sections. Review private text before sharing.
+
+People who receive a .navo file can open it in the standalone HTML editor or any plain-text editor. Apps that do not know this extension may require Open with. To share a finished layout with someone who does not use Navo, send the PDF.
+
+Windows setup
+
+Navo.exe opens the editor in Edge, Chrome or your default browser. Each window uses its own temporary loopback session on your computer. No remote service is required. If an inactive tab loses its temporary session, use File > Save as or Download a copy. Reopen the saved file to resume.
+
+Install Navo.cmd runs Navo.exe --install. It installs the application in %LOCALAPPDATA%\NavoStudio and registers .navo for the current user. If another app still opens .navo, use Open with and choose Navo.exe from that folder. To remove the registration close all Navo windows, allow up to six minutes for local sessions to finish, and run Uninstall Navo.cmd from this folder. Documents are left in place.
+
+Verification
+
+The Chromium editor, desktop document service, same-file save, external-change conflict, Word export and text reimport, Markdown export and print-to-PDF output were exercised on Linux. The Windows executable was cross-compiled and inspected. Actual Windows association, Windows file dialogs and OS-specific save behavior have not been verified on Windows.

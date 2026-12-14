@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "@sparticuz/chromium": "^158.0.1",
+    "@tiptap/core": "^3.35.2",
+    "@tiptap/extension-table": "^3.35.2",
+    "@tiptap/markdown": "^3.35.2",
+    "@tiptap/starter-kit": "^3.35.2",
+    "docx": "^9.16.2",
+    "esbuild": "^0.28.2",
+    "lucide-static": "^1.91.0",
+    "mammoth": "^1.13.1",
+    "markdown-it": "^14.3.3"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3",
+    "resedit": "^3.1.1"
+  }
+}

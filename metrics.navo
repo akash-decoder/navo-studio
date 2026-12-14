@@ -1,0 +1,26 @@
+<!-- @navo {"version":"0.1","id":"metrics"} -->
+<!-- @section {"id":"pairs","priority":8} -->
+# Pairing rule
+Match each prediction to the correct label by sample ID.
+
+<!-- @section {"id":"accuracy","priority":10,"depends":["pairs"],"source":"review_demo.py"} -->
+## Missing predictions
+Python's zip() stops at the shorter list. Two matches can hide a third missing prediction.
+Reject unequal lengths before computing accuracy.
+
+<!-- @section {"id":"fixture","kind":"data","depends":["accuracy"]} -->
+## Regression fixture
+Labels are [1, 0, 1]. Predictions are [1, 0]. Expect a length mismatch.
+
+<!-- @section {"id":"latency"} -->
+## Latency
+Report median and 95th percentile request times in milliseconds.
+Keep warm-up runs separate from the measured sample.
+
+<!-- @section {"id":"cost"} -->
+## Cost
+Record input and output token counts separately. Include failed requests and retries in the total.
+
+<!-- @section {"id":"style","kind":"instruction"} -->
+## Writing preference
+Explain accuracy using one short example.
