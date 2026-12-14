@@ -61,4 +61,18 @@ Word import reads text. Complex formatting and images may be lost. Save before c
 
 [Build and test](BUILD.md) · [JavaScript and TypeScript SDK](sdk/README.md) · [Release files](https://github.com/akash-decoder/navo-studio/releases) · [Report an issue](https://github.com/akash-decoder/navo-studio/issues)
 
-The browser editor and local document service were tested on Linux with Chromium. The Windows binary was cross-compiled. Windows installation and file association still need a native Windows test.
+## Verification
+
+[![Windows native verification](https://github.com/akash-decoder/navo-studio/actions/workflows/windows-native.yml/badge.svg)](https://github.com/akash-decoder/navo-studio/actions/workflows/windows-native.yml)
+
+The browser editor and local document service were previously tested on Linux with Chromium. The v0.6.0 release binary was cross-compiled. The native Windows workflow now builds the editor and executable on Windows, runs Go desktop tests and uploads a build artifact. Check the workflow results for the actual status.
+
+**Interactive installer acceptance checks (still required):** On a clean Windows 10/11 test account or VM, extract the release ZIP and:
+
+1. Run Install Navo.cmd, confirm the prompt, and check that Navo.exe is installed under %LOCALAPPDATA%\\NavoStudio.
+2. Double-click a copy of Welcome.navo; choose Navo Studio if prompted. Verify the document loads and can be edited and saved with Ctrl+S. Reopen it to check persistence.
+3. Confirm that an existing default application is not replaced without consent. Test cancellation as well.
+4. Close Navo, run Uninstall Navo.cmd from the extracted folder and confirm that the installed executable and Navo-specific registration are removed while the documents and unrelated app registration remain intact.
+5. Record the Windows version, release or commit, and pass/fail for each check. Do not mark the release as installer-verified until these checks pass.
+
+The automated workflow does not certify interactive installation, Windows 10 compatibility, SmartScreen behavior, or file associations.
