@@ -6,6 +6,11 @@ Navo Studio is an offline document editor for Windows and the browser. Write on 
 
 **[Download for Windows](https://github.com/akash-decoder/navo-studio/releases/download/v0.6.0/Navo-Studio-Windows-0.6.zip)** · **[Download the browser editor](https://github.com/akash-decoder/navo-studio/releases/download/v0.6.0/Navo-Studio-0.6.html)** · **[Try a sample document](https://github.com/akash-decoder/navo-studio/releases/download/v0.6.0/Welcome.navo)**
 
+## Two ways to try Navo
+
+- **Try the editor:** [download Navo Studio and open `Welcome.navo`](https://github.com/akash-decoder/navo-studio/releases/tag/v0.6.0). This is a short editor tour.
+- **See what the format adds:** open [`metrics.navo`](https://github.com/akash-decoder/navo-studio/blob/v0.6.0/metrics.navo). The tagged SDK retrieves the regression fixture with its pairing and missing-predictions rules. The default SDK retrieval of the Markdown export keeps the parent section but misses the explicitly linked sibling rule. That is a specific SDK comparison, not a general claim about all Markdown retrieval.
+
 ## What is a .navo file?
 
 A `.navo` file is a UTF-8 text document. In its simplest form it reads like Markdown. A title starts with `#`, a section starts with `##`, and a pair of asterisks on each side makes text bold.
